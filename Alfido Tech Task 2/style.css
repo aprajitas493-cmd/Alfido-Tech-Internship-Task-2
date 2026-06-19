@@ -1,0 +1,12 @@
+body {
+    background: #121212;
+    color: white;
+    text-align: center;
+}
+
+.music-card {
+    background: #282828;
+    padding: 20px;
+    margin: 50px auto;
+    width: 300px;
+}
